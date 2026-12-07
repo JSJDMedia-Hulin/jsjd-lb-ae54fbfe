@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="1800">
+<meta name="robots" content="noindex, nofollow">
+<title>JSJD Daily Type — Today</title>
+<style>
+  html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #000; overflow: hidden; }
+  img { display: block; width: 100vw; height: 100vh; object-fit: contain; }
+</style>
+</head>
+<body>
+<img id="lb" alt="JSJD Daily Type leaderboard">
+<script>
+  var img = document.getElementById('lb');
+  function load() {
+    var next = new Image();
+    next.onload = function () { img.src = next.src; };
+    next.src = 'leaderboard.png?t=' + Date.now();
+  }
+  load();
+  setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
